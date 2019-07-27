@@ -1,4 +1,4 @@
-cmdfetch 0.01A's supported distributions as of right now are as follows:
+cmdfetch 0.01A's supported operating systems as of right now are as follows:
 
 | Distribution  | Support added | OS | Kernel | Uptime | Packages | Shell | Resolution | CPU | GPU | RAM
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
@@ -14,3 +14,4 @@ cmdfetch 0.01A's supported distributions as of right now are as follows:
 | Ubuntu (WSL)  | V0.01A        | ✔️ | ✔️ |  ✔️ | ✔️ | ✔️ | ❌ | ✔️ | ✔️ | ✔️ |
 | Windows (Cygwin) | V0.01A        | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ |
 | Windows (MSYS2) | V0.01A        | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ |
+| Windows (Native) | V0.01A        | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ | ✔️ |
